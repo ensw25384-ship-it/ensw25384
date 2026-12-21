@@ -1,1 +1,42 @@
-# ensw25384
+<h1 align="center">Hi 👋, I'm Ahmed</h1>
+
+<h3 align="center">Software Engineering Student | Aspiring Developer</h3>
+
+---
+
+### 👨‍💻 About Me
+
+- 🎓 Software Engineering Student
+- 🤖 Interested in Artificial Intelligence
+- 💻 Learning Software Development
+- 🌐 Interested in Web Development and System Programming
+- 🚀 Working on improving my programming skills every day
+
+### 🛠️ Languages and Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,cs,html,css,js,git,github,vscode" />
+</p>
+
+### 📚 Currently Learning
+
+- Data Structures & Algorithms
+- Python and Artificial Intelligence
+- Software Engineering
+- Web Development
+
+### 🎯 My Goals
+
+- Build real-world software projects
+- Develop my own AI applications
+- Become a professional Software Engineer
+
+### 📫 Connect With Me
+
+- GitHub: https://github.com/YOUR_USERNAME
+
+---
+
+<p align="center">
+  <i>Building, learning, and improving every day.</i>
+</p>
