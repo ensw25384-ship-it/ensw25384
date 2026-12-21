@@ -32,8 +32,9 @@
 - Become a professional Software Engineer
 
 ### 📫 Connect With Me
-
-- GitHub: https://github.com/YOUR_USERNAME
+ - https://www.linkedin.com/in/ahmad-qhalib-qasim-1338a9457/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BY3pJ%2FDSyReuARtywZZVgwA%3D%3D
+ - 07511539496
+ - ensw25384@student.su.edu.krd
 
 ---
 
